@@ -21,7 +21,7 @@
   - [ ] Allow Contractor to upload pictures
 
 ### Day 5
-  - [ ] Fixed Bugs
+  - [ ] Fix Bugs
   - [ ] Refactor Code and optimize logic
 
 ### Final Weekend
